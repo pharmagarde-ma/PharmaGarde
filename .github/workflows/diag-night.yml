@@ -5,21 +5,24 @@ jobs:
   diag:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch district page and look for night data
+      - name: Inspect
+        shell: bash
         run: |
-          U="https://www.syndicat-pharmaciens-marrakech.com/ar/pharmacies-de-garde-marrakech/medina"
-          curl -sL -A "Mozilla/5.0" "$U" -o medina.html
-          echo "SIZE: $(wc -c < medina.html)"
-          echo "=== night markers ==="
-          grep -o -i -E '.{80}(nuit|night|ليل).{80}' medina.html | head -30
-          echo "=== script srcs ==="
-          grep -o -E '<script[^>]*src="[^"]+"' medina.html | head -30
-          echo "=== api/fetch hints ==="
-          grep -o -i -E '.{60}(/api/|fetch\(|axios|wire:|livewire|x-data|hx-get|data-type|data-mode).{100}' medina.html | head -30
-          echo "=== tab buttons ==="
-          grep -o -E '.{100}(حراسة الليل|حراسة النهار).{200}' medina.html | head -10
-          echo "=== try variants ==="
-          for q in "?type=nuit" "?type=night" "?mode=night" "?garde=nuit" "?periode=nuit" "#night"; do
-            c=$(curl -sL -A "Mozilla/5.0" "$U$q" | grep -c -E 'العاشرة ليلا إلى التاسعة')
-            echo "$q -> night-hours-lines: $c"
+          set +e
+          B="https://www.syndicat-pharmaciens-marrakech.com"
+          UA="Mozilla/5.0"
+          curl -sL -A "$UA" "$B/ar/pharmacies-de-garde-marrakech/medina" -o medina.html
+          curl -sL -A "$UA" "$B/ar/pharmacies-de-garde-marrakech-nuit" -o nuit.html
+          curl -sL -A "$UA" "$B/assets/front_new/app.js" -o app.js
+          echo "sizes: $(wc -c < medina.html) $(wc -c < nuit.html) $(wc -c < app.js)"
+          echo "=== medina: lines with garde/nuit/jour markers ==="
+          grep -n -i -E 'nuit|night|ليل|نهار|jour|tab|toggle' medina.html | cut -c1-220 | head -40
+          echo "=== nuit page: tabs ==="
+          grep -n -i -E 'nuit|night|jour|tab|toggle|href="[^"]*medina' nuit.html | cut -c1-220 | head -40
+          echo "=== app.js hints ==="
+          grep -o -i -E '.{0,60}(nuit|night|/api/|fetch\(|localStorage|sessionStorage|cookie|period|garde).{0,80}' app.js | head -40
+          echo "=== cookie jar test ==="
+          for v in nuit night "type=nuit"; do
+            c=$(curl -sL -A "$UA" -H "Cookie: type=$v; garde=$v; mode=$v" "$B/ar/pharmacies-de-garde-marrakech/medina" | grep -c 'العاشرة ليلا')
+            echo "cookie $v -> $c"
           done
