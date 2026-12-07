@@ -5,24 +5,15 @@ jobs:
   diag:
     runs-on: ubuntu-latest
     steps:
-      - name: Inspect
+      - name: Inspect all districts
         shell: bash
         run: |
           set +e
-          B="https://www.syndicat-pharmaciens-marrakech.com"
-          UA="Mozilla/5.0"
-          curl -sL -A "$UA" "$B/ar/pharmacies-de-garde-marrakech/medina" -o medina.html
-          curl -sL -A "$UA" "$B/ar/pharmacies-de-garde-marrakech-nuit" -o nuit.html
-          curl -sL -A "$UA" "$B/assets/front_new/app.js" -o app.js
-          echo "sizes: $(wc -c < medina.html) $(wc -c < nuit.html) $(wc -c < app.js)"
-          echo "=== medina: lines with garde/nuit/jour markers ==="
-          grep -n -i -E 'nuit|night|ليل|نهار|jour|tab|toggle' medina.html | cut -c1-220 | head -40
-          echo "=== nuit page: tabs ==="
-          grep -n -i -E 'nuit|night|jour|tab|toggle|href="[^"]*medina' nuit.html | cut -c1-220 | head -40
-          echo "=== app.js hints ==="
-          grep -o -i -E '.{0,60}(nuit|night|/api/|fetch\(|localStorage|sessionStorage|cookie|period|garde).{0,80}' app.js | head -40
-          echo "=== cookie jar test ==="
-          for v in nuit night "type=nuit"; do
-            c=$(curl -sL -A "$UA" -H "Cookie: type=$v; garde=$v; mode=$v" "$B/ar/pharmacies-de-garde-marrakech/medina" | grep -c 'العاشرة ليلا')
-            echo "cookie $v -> $c"
+          B="https://www.syndicat-pharmaciens-marrakech.com/ar/pharmacies-de-garde-marrakech"
+          for d in medina grand-gueliz daoudiat hay-charaf hay-dar-esaada hay-al-izdihar hay-al-fadl sidi-ghanem-azzouzia targa hay-hassani ain-itti nakhil-sud sidi-youssef lamhamid; do
+            curl -sL -A "Mozilla/5.0" "$B/$d" -o p.html
+            cards=$(grep -c 'pharmacy-card__title\|class="pharmacy-card"' p.html)
+            echo "## $d size=$(wc -c < p.html) cards=$cards"
+            grep -o -E 'لائحة الحراسة [^<]{0,60}' p.html | head -2
+            grep -o -E 'من (التاسعة|العاشرة)[^<]{0,50}' p.html | sort | uniq -c
           done
