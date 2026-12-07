@@ -1,0 +1,25 @@
+name: Diagnose night list
+on:
+  workflow_dispatch: {}
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch district page and look for night data
+        run: |
+          U="https://www.syndicat-pharmaciens-marrakech.com/ar/pharmacies-de-garde-marrakech/medina"
+          curl -sL -A "Mozilla/5.0" "$U" -o medina.html
+          echo "SIZE: $(wc -c < medina.html)"
+          echo "=== night markers ==="
+          grep -o -i -E '.{80}(nuit|night|ليل).{80}' medina.html | head -30
+          echo "=== script srcs ==="
+          grep -o -E '<script[^>]*src="[^"]+"' medina.html | head -30
+          echo "=== api/fetch hints ==="
+          grep -o -i -E '.{60}(/api/|fetch\(|axios|wire:|livewire|x-data|hx-get|data-type|data-mode).{100}' medina.html | head -30
+          echo "=== tab buttons ==="
+          grep -o -E '.{100}(حراسة الليل|حراسة النهار).{200}' medina.html | head -10
+          echo "=== try variants ==="
+          for q in "?type=nuit" "?type=night" "?mode=night" "?garde=nuit" "?periode=nuit" "#night"; do
+            c=$(curl -sL -A "Mozilla/5.0" "$U$q" | grep -c -E 'العاشرة ليلا إلى التاسعة')
+            echo "$q -> night-hours-lines: $c"
+          done
