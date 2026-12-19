@@ -2,11 +2,11 @@
   "city": "Marrakech",
   "source": "https://www.syndicat-pharmaciens-marrakech.com/ar/pharmacies-de-garde-marrakech",
   "nightSource": "https://www.syndicat-pharmaciens-marrakech.com/ar/pharmacies-de-garde-marrakech-nuit",
-  "dayFrom": "2026-12-12",
-  "dayTo": "2026-12-18",
+  "dayFrom": "2026-12-19",
+  "dayTo": "2026-12-25",
   "dayHours": "من 9 صباحا إلى 10 ليلا",
-  "nightFrom": "2026-12-12",
-  "nightTo": "2026-12-18",
+  "nightFrom": "2026-12-19",
+  "nightTo": "2026-12-25",
   "nightHours": "من 10 ليلا إلى 9 صباحا",
   "night": [
     {
@@ -15,14 +15,14 @@
     },
     {
       "district": "جليز الكبير",
-      "count": 3
+      "count": 2
     },
     {
       "district": "الداوديات",
       "count": 2
     },
     {
-      "district": "حي دار السعادة",
+      "district": "حي الإزدهار",
       "count": 1
     },
     {
@@ -56,212 +56,220 @@
   ],
   "pharmacies": [
     {
-      "name": "Arset Ihiri",
+      "name": "Jamaa El Fena-Bab Fteuh",
       "district": "المدينة",
-      "address": "67, Arset Ben Brahim Médina Arset Ihiri (près de Restaurant Yacout)",
-      "phone": "0524-38-23-44",
-      "lat": 31.637495,
-      "lng": -7.995384
+      "address": "46, Place Bab Fteuh, près de la Place Jamaâ El Fna, à côté du café Argana",
+      "phone": "0524-44-26-78",
+      "lat": 31.627341,
+      "lng": -7.989167
     },
     {
-      "name": "El Mellah",
+      "name": "Sijilmassa",
       "district": "المدينة",
-      "address": "1 et 2 Derb Sekkaya Hay Salam (EL Mellah) près des Herboristes Médina",
-      "phone": "0524-38-52-29",
-      "lat": 31.619503,
-      "lng": -7.983706
+      "address": "209, Arsat Ali Oussalh Bab Lakhmis (Route entre Bab Taghzoute et Hôpital El Antaki)",
+      "phone": "0525-17-62-77",
+      "lat": 31.639487,
+      "lng": -7.985988
     },
     {
-      "name": "Ibn Atia",
+      "name": "Du Gueliz",
       "district": "جليز الكبير",
-      "address": "Bd. A. Khattabi, devant siège Banque Populaire entrée Hay Koudia n°1 près école Ibn Atia et BIM Mabrouka Akioud",
-      "phone": "0524-43-27-77",
-      "lat": 31.652414,
-      "lng": -8.031146
+      "address": "52, Bd. My R’chid à côté du Cinéma Palace et Tiercé Guéliz",
+      "phone": "0524-44-88-00",
+      "lat": 31.632695,
+      "lng": -8.01275
     },
     {
-      "name": "L’Unité",
+      "name": "Fleming",
       "district": "جليز الكبير",
-      "address": "Av. Hassan II, en face de la Gendarmerie Royale",
-      "phone": "0524-44-85-54",
-      "lat": 31.633067,
-      "lng": -8.005966
+      "address": "derrière le Cimetière Européen, entre l'Arrondossement Guéliz et BIM et à 150m du Complexe de Justice",
+      "phone": "0524-42-22-26",
+      "lat": 31.641519,
+      "lng": -8.009356
     },
     {
-      "name": "Dar Taleb",
+      "name": "Ennaim Conseils",
       "district": "جليز الكبير",
-      "address": "Hôtel Ayoub en face de la Fac. de Médecine et Pharmacie Semlalia (derrière l’Hôpital Ibn Tofail)",
-      "phone": "0520-05-28-14",
-      "lat": 31.643428,
-      "lng": -8.012373
-    },
-    {
-      "name": "Anoual",
-      "district": "جليز الكبير",
-      "address": "182, Av. Abdelkrim Khattabi après la gare des trains et théâtre royal, 1ère phcie à votre droite vers casablanca",
-      "phone": "0524-44-83-51",
-      "lat": 31.632771,
-      "lng": -8.016629
-    },
-    {
-      "name": "Chahrazade",
-      "district": "الداوديات",
-      "address": "212, derrière le Stade de Foot Hay Mohammadi Unité III (Diour L’massakine)",
-      "phone": "0524-30-57-57",
-      "lat": 31.656299,
-      "lng": -7.996954
-    },
-    {
-      "name": "Jawhara",
-      "district": "الداوديات",
-      "address": "164, Sidi Abad 3, à 150m de la Patisserie Aymane vers l'école Zola à côté de la crèche l'enfantaisie et du café Pinokio",
-      "phone": "0524-30-74-18",
-      "lat": 31.657291,
-      "lng": -8.01308
-    },
-    {
-      "name": "Ben Youssef",
-      "district": "الداوديات",
-      "address": "Centre Commercial Riad Salam près de l’école El Iraki II et l’Hôtel Ibis, route de Casa",
-      "phone": "0524-29-11-11",
-      "lat": 31.680667,
-      "lng": -8.001597
-    },
-    {
-      "name": "Majorelle",
-      "district": "الداوديات",
-      "address": "Angle Allal El Fassi et Yacoub El Mansour Daoudiate",
-      "phone": "0524-44-90-24",
-      "lat": 31.640146,
-      "lng": -7.999879
-    },
-    {
-      "name": "Al Izdihar",
-      "district": "حي الإزدهار",
-      "address": "Maison Suzuki devant Hamam Dalila et Mosquée Izdihar 1 près du pont Hay Sinai",
-      "phone": "0524-33-54-56",
-      "lat": 31.666263,
-      "lng": -8.032437
-    },
-    {
-      "name": "Jennan Essaada",
-      "district": "سيدي غانم العزوزية",
-      "address": "Résidence Saada 2, route Azzouzia à côté de la ferraille Q. I. Sidi Ghanem",
-      "phone": "0524-33-61-63",
-      "lat": 31.680036,
-      "lng": -8.05487
-    },
-    {
-      "name": "Sofia",
-      "district": "تاركة",
-      "address": "Lot. Sofia, Résid. Bahia à côté Café Mawazine Targa, rte Sidi M'barek vers Targa, devant Agence BMCE Targa Sofia",
-      "phone": "0524-34-83-48",
-      "lat": 31.640791,
-      "lng": -8.045228
-    },
-    {
-      "name": "Bilal",
-      "district": "الحي الحسني",
-      "address": "Massira I C entre Marjane Market et école Manar face Patisserie OURTAN et Lot. Gharb1 Im. D, à 100m de Hamam Raha",
-      "phone": "0524-34-55-30",
-      "lat": 31.637354,
-      "lng": -8.062283
-    },
-    {
-      "name": "Vidal",
-      "district": "الحي الحسني",
-      "address": "Hay Iziki 3 n°43, Magasin N° 2, Q.I. (Azli Sud) direction Mala'Ib Alqorb route Lamhamid, à côté de Bim, la Mosquée et de Hammam Iziki 3",
-      "phone": "0767-94-47-24",
-      "lat": 31.6135122,
-      "lng": -8.0554237
-    },
-    {
-      "name": "Soudri",
-      "district": "الحي الحسني",
-      "address": "391, Socoma B Soudri, Terminus 66 près de l'ancienne Mosquée Lagsseb",
-      "phone": "0524-34-41-73",
-      "lat": 31.620871,
-      "lng": -8.068384
-    },
-    {
-      "name": "Les Amandiers",
-      "district": "الحي الحسني",
-      "address": "28, Lot. Les Amandiers Ain Mezouar en face du nouveau Hôpital Miliaire",
-      "phone": "0524-42-32-18",
+      "address": "Avenue Mohamed 6 près de l'hôtel Kech et de la clinique Américaine, en direction de la Route d'Ourika.",
+      "phone": "0524-38-53-34",
       "lat": null,
       "lng": null
     },
     {
-      "name": "Ibn Toumert",
+      "name": "Jbal Gueliz",
+      "district": "جليز الكبير",
+      "address": "137, Lot. Zitoune 5, Qt Militaire 114, Zone Militaire près du Tunnel de la rte Targa près du Tribunal du Commerce",
+      "phone": "0524-45-86-35",
+      "lat": 31.642961,
+      "lng": -8.039817
+    },
+    {
+      "name": "Zineb",
+      "district": "الداوديات",
+      "address": "7, Dar Al Bir Wa Al Ihssane, en face Diour L’Massakine et près du Marché couvert Belbekkar",
+      "phone": "0524-31-17-55",
+      "lat": 31.65901,
+      "lng": -7.992832
+    },
+    {
+      "name": "Alistiklal",
+      "district": "الداوديات",
+      "address": "50, Assif B, Bd. 18 Novembre",
+      "phone": "0524-30-34-01",
+      "lat": 31.653467,
+      "lng": -8.008607
+    },
+    {
+      "name": "Les Iris",
+      "district": "الداوديات",
+      "address": "79, Bd Machaâr Haram, Sidi Abbad 3 à 300m de la patisserie Aymane vers l'école des Mines",
+      "phone": "0524-30-72-60",
+      "lat": 31.659682,
+      "lng": -8.014257
+    },
+    {
+      "name": "Lkssour",
+      "district": "الداوديات",
+      "address": "10, Lot. El Hamra Amerchich, derrière Café Malizia (Hay Lakssour) fin Av. Allal El Fassi",
+      "phone": "0524-33-16-12",
+      "lat": 31.666844,
+      "lng": -8.008285
+    },
+    {
+      "name": "Al Youssr",
+      "district": "حي الشرف",
+      "address": "14 Résidence Rania 168, Lot. Yasmine 1 Al Izdihar",
+      "phone": "0626-71-73-68",
+      "lat": 31.671853,
+      "lng": -8.020152
+    },
+    {
+      "name": "Al Massar",
+      "district": "سيدي غانم العزوزية",
+      "address": "580, Lot. Al Massar Rte de Safi 2ème ruelle à droite après le pont, à côté du Crédit du Maroc",
+      "phone": "0524-33-53-81",
+      "lat": 31.671618,
+      "lng": -8.040345
+    },
+    {
+      "name": "Al Akhawayne",
+      "district": "سيدي غانم العزوزية",
+      "address": "2531, Lot Azzouzia, à 100m du centre de santé urbaine Azzouzia",
+      "phone": "0524-20-52-44",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "Premium",
+      "district": "تاركة",
+      "address": "Targa Jawhar II, en face de la Clinique Grand Atlas et la Clinique Al Omouma",
+      "phone": "0524-49-59-69",
+      "lat": 31.663882,
+      "lng": -7.989478
+    },
+    {
+      "name": "De La Base",
       "district": "الحي الحسني",
-      "address": "Rte principale d'Agadir/Essaouira, résidence Ibn Toumert à 200m de l'ANAPEC et Club de Pétanque près du Café les Bons Frères",
-      "phone": "0524-49-40-91",
-      "lat": 31.627735,
-      "lng": -8.046121
+      "address": "19, Imm. 179, Hay saâda devant l'usine Somia à côté de la Base Militaire",
+      "phone": "0524-44-79-89",
+      "lat": 31.624088,
+      "lng": -8.030301
     },
     {
-      "name": "Zohour",
+      "name": "Al Bouchra",
+      "district": "الحي الحسني",
+      "address": "476, Massira I A 11ème Arrond., 1ère ruelle à droite,à côté de Boutique TAXI et près Hamam Marjane derrière droguerie Souss",
+      "phone": "0524-34-49-70",
+      "lat": 31.631813,
+      "lng": -8.053481
+    },
+    {
+      "name": "Oum Rabii",
+      "district": "الحي الحسني",
+      "address": "Massira 3 Bloc C N° 466 à 200m de Moqataa Massira 3 et du Centre de Cancérologie Lalla Salma",
+      "phone": "0666-98-08-83",
+      "lat": 31.642324,
+      "lng": -8.063383
+    },
+    {
+      "name": "Berradi Iii",
+      "district": "الحي الحسني",
+      "address": "179, Lot. Berradi 3, près Mosquée et Hamam Berradi3 Socoma2 et entre école Excel Berradi et Pâtisserie Al Aqssa",
+      "phone": "0524-34-04-10",
+      "lat": 31.623268,
+      "lng": -8.069225
+    },
+    {
+      "name": "Al Hilal",
+      "district": "الحي الحسني",
+      "address": "La Route de Ferran Trab à Carrelage Bidaoui et tournez à gauche après le Feau Rouge Azli Sud",
+      "phone": "0524-34-23-98",
+      "lat": 31.617811,
+      "lng": -8.055911
+    },
+    {
+      "name": "Fakhara",
       "district": "عين إيطي",
-      "address": "Zohour 2 Aïn Itti derrière cimetière Bab Khmiss près de la nouvelle Station Total Rte Méknès",
-      "phone": "0524-32-83-42",
-      "lat": 31.642808,
-      "lng": -7.982746
+      "address": "130, Hay Fekhara, à côté du Village Touristique Rte Wilaya SYBA (entre Bab Kechich et Bab Dbagh)",
+      "phone": "0524-31-46-72",
+      "lat": 31.637843,
+      "lng": -7.978941
     },
     {
-      "name": "Borj Ennakhil",
+      "name": "Dar Tounsi",
       "district": "عين إيطي",
-      "address": "Route de Fès \" Nakhla al 3ouja \" Entrée Tamsna en face du Jnane Lkbir",
-      "phone": "0524-32-97-89",
-      "lat": 31.648396,
-      "lng": -7.963016
+      "address": "66, Biout El Boun Rte de Meknès après Aïn Itti et en face de Villas Borj Ennakhil et près de METRO",
+      "phone": "0524-32-96-52",
+      "lat": 31.648667,
+      "lng": -7.952077
     },
     {
-      "name": "Chams Nakhil",
+      "name": "Lakhili",
       "district": "النخيل الجنوبي",
-      "address": "Lakhili Arset El Mellakh n°43, Marrakech Sud près du Centre de Santé Annakhil Route de Tallaght",
-      "phone": "0529-80-50-83",
-      "lat": 31.6117637,
-      "lng": -8.0161719
+      "address": "103, Lakhili à côté de Massi, Route de la forêt entre Souk R'bii et Atacadao Nakhil Sud",
+      "phone": "0701-41-02-41",
+      "lat": null,
+      "lng": null
     },
     {
-      "name": "La Palestine",
+      "name": "Wahat Sidi Youssef",
       "district": "سيدي يوسف",
-      "address": "4, Lot. Tassaltante, près grande Mosquée de Sissane et derrière Oasis d’Agdal SYBA",
-      "phone": "0524-40-47-38",
-      "lat": 31.602352,
-      "lng": -7.968966
+      "address": "170, Douar Dlam en face des remparts Sidi Youssef Ben Ali",
+      "phone": "0524-40-73-23",
+      "lat": 31.599418,
+      "lng": -7.960872
     },
     {
-      "name": "Bab Assalam",
+      "name": "Jnane Slimane",
       "district": "المحاميد",
-      "address": "Mhamid 9 N°323 près Izdihar 2",
-      "phone": "0631-32-32-69",
-      "lat": 31.57452796057738,
-      "lng": -8.062259284362215
+      "address": "Mag 1 RDC Imm. C6L Jnane Slimane 4 Mhamid 9",
+      "phone": "0524-37-12-45",
+      "lat": 31.57238979379256,
+      "lng": -8.059753311690162
     },
     {
-      "name": "Bouakkaz",
+      "name": "La Grande Pharmacie",
       "district": "المحاميد",
-      "address": "Lot. Bouakkaz, route M’hamid en face de l’Aéroport et près de l’ancienne Mosquée",
-      "phone": "0524-37-13-29",
-      "lat": 31.595633,
-      "lng": -8.023122
+      "address": "86, M'hamid Saâda I, Bd. El Boughaz à côté de l'Etablissement Al Inchirah",
+      "phone": "0524-37-03-33",
+      "lat": 31.596626,
+      "lng": -8.035097
     },
     {
-      "name": "Nakhil Mhamid",
+      "name": "Addaoui",
       "district": "المحاميد",
-      "address": "Mhamid 5 Av. Ennakhil à côté de la Mosquée My Hassan et l'Ecole privée Al Himam",
-      "phone": "0524-36-12-36",
-      "lat": 31.5944387,
-      "lng": -8.0418518
+      "address": "Av. Annakhil, 3ème ruelle à droite après le rond point de la salle couverte de la prefecture d'Askajour et du 12ème Arrondissement Lot. Addaoui Askadjour",
+      "phone": "0524-37-00-47",
+      "lat": 31.5907573,
+      "lng": -8.061162
     },
     {
-      "name": "Urgence",
+      "name": "Résidences Nouha",
       "district": "المحاميد",
-      "address": "Toudgha n°28 près de la Mosquée Chkili et la nouvelle Agence de la RADEEMA",
-      "phone": "0529-99-16-98",
-      "lat": 31.586522,
-      "lng": -8.050799
+      "address": "2296, Lot. Maâtallah M’hamid à côté du Terminus de bus n° 18 et école Sijilmassa et Lycée Al Atlas",
+      "phone": "0524-37-27-85",
+      "lat": 31.604021,
+      "lng": -8.05156
     }
   ]
 }
